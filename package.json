@@ -1,0 +1,29 @@
+{
+  "name": "swarmium-spec",
+  "version": "0.1.0",
+  "description": "Swarm spec and controls for AI agent swarms on Elysium: validate a spec, check each agent action against roles, markets, position size, daily loss and the kill switch, read Elysium and Hyperliquid prices. Library and CLI. Read-only, no API keys.",
+  "license": "Apache-2.0",
+  "author": "Swarmium",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "bin": { "swarmium-spec": "dist/cli.js" },
+  "files": ["dist", "examples"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run tests/spec.test.ts",
+    "test:live": "vitest run tests/live.test.ts",
+    "typecheck": "tsc --noEmit",
+    "prepare": "tsup"
+  },
+  "keywords": ["swarmium", "ai-agents", "agent-swarm", "elysium", "hyperliquid", "risk-controls", "kill-switch"],
+  "devDependencies": {
+    "@types/node": "26.1.1",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.10"
+  },
+  "packageManager": "pnpm@12.16.1"
+}
