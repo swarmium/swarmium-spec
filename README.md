@@ -88,7 +88,7 @@ Set `SWARMIUM_RPC` to your own Elysium RPC URL. The public RPCs stay as fallback
 
 ## Status
 
-This package is the rule set. The Swarmium coordination runtime, execution layer and controls engine are in progress. See swarmium-runner for a dry run of a swarm with these rules.
+This package is the rule set and the controls engine. It does not send orders. swarmium-runner runs a swarm with these rules in dry run.
 
 ## Develop
 
