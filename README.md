@@ -11,8 +11,8 @@ Read-only. It never asks for a private key, never signs and never sends a transa
 ## Install
 
 ```sh
-pnpm add swarmium-spec        # library
-npx swarmium-spec --help      # CLI, Node 20 or later
+npm install https://dapp.swarmium.io/sdk/swarmium-spec-0.1.0.tgz   # library and CLI, Node 20 or later
+npx swarmium-spec --help
 ```
 
 ## The spec
